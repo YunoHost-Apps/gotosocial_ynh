@@ -9,7 +9,7 @@ description.gl = "Servidor áxil para a rede social ActivityPub"
 description.ca = "Servidor de xarxa social basat en ActivityPub"
 description.fr = "Serveur de réseau social véloce basé sur ActivityPub"
 
-version = "0.22.3~ynh1"
+version = "0.22.6~ynh1"
 
 maintainers = [ "OniriCorpe" ]
 
@@ -95,10 +95,10 @@ ram.runtime = "200M"
 	[resources.sources.main]
 	in_subdir = false
 
-	amd64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.3/gotosocial_0.22.3_linux_amd64.tar.gz"
-	amd64.sha256 = "10ae814b5389aaaf6d1e2520fd2c61767a26b1a2c000a5c02f693d2f79ca448a"
-	arm64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.3/gotosocial_0.22.3_linux_arm64.tar.gz"
-	arm64.sha256 = "535b297e4b763d66616e6ee32e2895d86013ce99208f7f7353078bdeeb10ec17"
+	amd64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.6/gotosocial_0.22.6_linux_amd64.tar.gz"
+	amd64.sha256 = "a5a587fe04a6b24fa41409c5630a8580103a2b01f4056167fa6465a8f329c88b"
+	arm64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.6/gotosocial_0.22.6_linux_arm64.tar.gz"
+	arm64.sha256 = "949e6b4fca26530308774c3cf27f359ef6a0c7889d340886e702cb5fb36534ca"
 
 	autoupdate.asset.amd64 = "gotosocial_.*_linux_amd64.tar.gz$"
 	autoupdate.asset.arm64 = "gotosocial_.*_linux_arm64.tar.gz$"
@@ -108,14 +108,14 @@ ram.runtime = "200M"
 	[resources.sources.nowasm]
 	in_subdir = false
 
-	i386.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.3/gotosocial_0.22.3_linux_386_nowasm.tar.gz"
-	i386.sha256 = "382ea492955ab950df36ed85f6731e3a4d058c9c7c84ebbcc05e3b95d8eeb78d"
-	amd64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.3/gotosocial_0.22.3_linux_amd64_nowasm.tar.gz"
-	amd64.sha256 = "d416b826d404f5c369ccf7d5a592309aff2ae7453c4d51837d9e0300d1d33f9c"
-	arm64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.3/gotosocial_0.22.3_linux_arm64_nowasm.tar.gz"
-	arm64.sha256 = "437fa1d6c7fd5872e34ec7670480a7c8b27ba2528817bb0e8a09c706a9429cbd"
-	armhf.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.3/gotosocial_0.22.3_linux_armv7_nowasm.tar.gz"
-	armhf.sha256 = "70d953327aee45d73eb800eef4aa4a0387957fc892d0a3e4130231a12b8d5c15"
+	i386.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.6/gotosocial_0.22.6_linux_386_nowasm.tar.gz"
+	i386.sha256 = "52a172e69ed7ad0efe339f542be30181483487eeceb2a715c653718bca80a7b0"
+	amd64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.6/gotosocial_0.22.6_linux_amd64_nowasm.tar.gz"
+	amd64.sha256 = "8cd74c07445d58d3cca71a068a21ede58f202966a3cf3a377716c78ab5786041"
+	arm64.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.6/gotosocial_0.22.6_linux_arm64_nowasm.tar.gz"
+	arm64.sha256 = "fd511d9a21d94a60af93f69e48cb4214b22716d397d9c7e8936fa836c7bc1a4a"
+	armhf.url = "https://codeberg.org/superseriousbusiness/gotosocial/releases/download/v0.22.6/gotosocial_0.22.6_linux_armv7_nowasm.tar.gz"
+	armhf.sha256 = "844341b662e000a2499250c8d123b528ec8b086553e6454282d0397f58d933d5"
 
 	autoupdate.asset.i386 = "gotosocial_.*_linux_386_nowasm.tar.gz$"
 	autoupdate.asset.amd64 = "gotosocial_.*_linux_amd64_nowasm.tar.gz$"
